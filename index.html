@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Md. Abdullah Al Mamun | Software Engineering</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header class="navbar">
+      <div class="container nav-content">
+        <a href="#home" class="logo">Mamun<span>.</span></a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+        <nav class="nav-links" id="navLinks">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#experience">Roles</a>
+          <a href="#certifications">Achievements</a>
+          <a href="#contact" class="btn-nav">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">Available for Internships & Projects</span>
+          <h1>Hi, I'm <span class="accent">Md. Abdullah Al Mamun</span></h1>
+          <p class="subtitle">
+            Software Engineering Student • Full-Stack & Computer Vision
+            Developer
+          </p>
+          <p class="hero-desc">
+            I build practical, user-focused software from React and FastAPI web
+            dashboards to YOLOv8 computer vision systems backed by solid
+            fundamentals in algorithms, databases, and system design.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img
+            src="Assets/profile.png"
+            alt="Md. Abdullah Al Mamun"
+            onerror="
+              this.src =
+                'https://via.placeholder.com/300x300/5B21B6/FFFFFF?text=Mamun'
+            "
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="card about-card">
+          <p>
+            I am an undergraduate student in the Department of Software
+            Engineering at Daffodil International University. My technical work
+            spans full-stack web development, relational databases, Linux
+            environments, and applied computer vision.
+          </p>
+          <p>
+            I enjoy leading collaborative engineering teams from initial system
+            modeling and documentation through deployment using Docker, GitHub,
+            and cloud platforms like Vercel and Hugging Face Spaces. Outside of
+            coding, I design vector emblems and jerseys and practice guitar.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="card">
+            <h3>Languages</h3>
+            <div class="tag-list">
+              <span class="tag"
+                ><i class="devicon-python-plain colored"></i> Python 3.12</span
+              >
+              <span class="tag"
+                ><i class="devicon-java-plain colored"></i> Java</span
+              >
+              <span class="tag"><i class="devicon-c-plain colored"></i> C</span>
+              <span class="tag"
+                ><i class="devicon-javascript-plain colored"></i>
+                JavaScript</span
+              >
+              <span class="tag"
+                ><i class="devicon-azuresqldatabase-plain colored"></i>
+                SQL</span
+              >
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Web & Frameworks</h3>
+            <div class="tag-list">
+              <span class="tag"
+                ><i class="devicon-html5-plain colored"></i> HTML5</span
+              >
+              <span class="tag"
+                ><i class="devicon-css3-plain colored"></i> CSS3</span
+              >
+              <span class="tag"
+                ><i class="devicon-react-original colored"></i> React.js</span
+              >
+              <span class="tag"
+                ><i class="devicon-fastapi-plain colored"></i> FastAPI</span
+              >
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Tools & Deployment</h3>
+            <div class="tag-list">
+              <span class="tag"
+                ><i class="devicon-git-plain colored"></i> Git & GitHub</span
+              >
+              <span class="tag"
+                ><i class="devicon-docker-plain colored"></i> Docker</span
+              >
+              <span class="tag"
+                ><i class="devicon-ubuntu-plain colored"></i> Linux
+                (Ubuntu)</span
+              >
+              <span class="tag"
+                ><i class="devicon-sqlite-plain colored"></i> SQLite</span
+              >
+              <span class="tag"
+                ><i class="devicon-vercel-original"></i> Vercel</span
+              >
+              <span class="tag"
+                ><i class="devicon-vscode-plain colored"></i> VS Code</span
+              >
+              <span class="tag"
+                ><i class="devicon-intellij-plain colored"></i> IntelliJ
+                IDEA</span
+              >
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Core CS & AI</h3>
+            <div class="tag-list">
+              <span class="tag"
+                ><i class="devicon-opencv-plain colored"></i> YOLOv8 / CV</span
+              >
+              <span class="tag">System Design</span>
+              <span class="tag">OOP</span>
+              <span class="tag">Algorithms</span>
+              <span class="tag">Operating Systems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="filter-group" id="projectFilters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="ai">AI / ML</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="academic">Academic</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1: HelmetGuard -->
+          <article class="card project-card" data-category="ai web">
+            <div class="project-top">
+              <a
+                href="Assets/Screenshot 2026-12-08 160048.png"
+                target="_blank"
+                rel="noopener"
+                class="project-preview"
+              >
+                <img
+                  src="Assets/Screenshot 2026-12-08 160048.png"
+                  alt="HelmetGuard Dashboard Screenshot"
+                />
+              </a>
+
+              <span class="project-type">Capstone Project • Project Lead</span>
+              <h3>HelmetGuard — Rider Helmet Detection System</h3>
+              <p>
+                Automated motorcycle rider helmet detection system built for
+                SE231 System Analysis & Design. Fine-tuned a YOLOv8 model for
+                image and video detection, backed by a FastAPI + SQLite API and
+                a React.js monitoring dashboard (running locally).
+              </p>
+            </div>
+            <div class="project-bottom">
+              <div class="tag-list">
+                <span class="tag"
+                  ><i class="devicon-opencv-plain colored"></i> YOLOv8</span
+                >
+                <span class="tag"
+                  ><i class="devicon-fastapi-plain colored"></i> FastAPI</span
+                >
+                <span class="tag"
+                  ><i class="devicon-react-original colored"></i> React.js</span
+                >
+                <span class="tag"
+                  ><i class="devicon-sqlite-plain colored"></i> SQLite</span
+                >
+                <span class="tag"
+                  ><i class="devicon-docker-plain colored"></i> Docker</span
+                >
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/illusioncdx-dot/helmetGuard"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub Repo →</a
+                >
+                <a
+                  href="Assets/Screenshot 2026-12-08 160048.png"
+                  target="_blank"
+                  rel="noopener"
+                  >Full Screenshot →</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Portfolio Website -->
+          <article class="card project-card" data-category="web">
+            <div class="project-top">
+              <span class="project-type">Web Application</span>
+              <h3>Personal Developer Portfolio</h3>
+              <p>
+                Responsive, accessible portfolio website built from scratch with
+                semantic HTML5, custom CSS variables, and vanilla JavaScript.
+                Features interactive project category filtering, mobile
+                navigation, and automated Vercel deployment.
+              </p>
+            </div>
+            <div class="project-bottom">
+              <div class="tag-list">
+                <span class="tag"
+                  ><i class="devicon-html5-plain colored"></i> HTML5</span
+                >
+                <span class="tag"
+                  ><i class="devicon-css3-plain colored"></i> CSS3</span
+                >
+                <span class="tag"
+                  ><i class="devicon-javascript-plain colored"></i>
+                  JavaScript</span
+                >
+                <span class="tag"
+                  ><i class="devicon-vercel-original"></i> Vercel</span
+                >
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/yourusername/my-portfolio"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub Repo →</a
+                >
+                <a href="#home">Live Site →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Academic Coursework -->
+          <article class="card project-card" data-category="academic">
+            <div class="project-top">
+              <span class="project-type">Academic Coursework</span>
+              <h3>Core Software Engineering Labs & Case Studies</h3>
+              <p>
+                Collection of laboratory implementations and analytical reports
+                spanning Object-Oriented Programming in Java, Algorithms Design
+                & Analysis, relational database design, OS memory management,
+                and software risk analysis.
+              </p>
+            </div>
+            <div class="project-bottom">
+              <div class="tag-list">
+                <span class="tag"
+                  ><i class="devicon-java-plain colored"></i> Java</span
+                >
+                <span class="tag"
+                  ><i class="devicon-c-plain colored"></i> C</span
+                >
+                <span class="tag"
+                  ><i class="devicon-azuresqldatabase-plain colored"></i>
+                  SQL</span
+                >
+                <span class="tag">OOP</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/illusioncdx-dot"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub →</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Background -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Academic Background</h2>
+        <div class="timeline">
+          <div class="card timeline-item">
+            <span class="timeline-date"> Batch 44</span>
+            <h3>B.Sc. in Software Engineering</h3>
+            <p class="institution">Daffodil International University</p>
+            <p>
+              <strong>Key Coursework:</strong> System Analysis & Design,
+              Operating Systems, Algorithms Design & Analysis, Database Systems,
+              Object-Oriented Programming, Computer Architecture, Software
+              Project Management, Discrete Mathematics, and Web Programming.
+            </p>
+          </div>
+
+          <div class="card timeline-item">
+            <span class="timeline-date">2020 – 2022</span>
+            <h3>Higher Secondary Certificate (HSC)</h3>
+            <p class="institution">Aminur Rahman College</p>
+            <p>Science Division</p>
+            <p>Higher Mathemetics, Physics, Chemistry,ICT</p>
+            <p>GPA: 5.00</p>
+          </div>
+
+          <div class="card timeline-item">
+            <span class="timeline-date">SSC Batch of 2020</span>
+            <h3>Secondary School Certificate (SSC)</h3>
+            <p class="institution">R.S.K.H. Institution</p>
+            <p>Science Division.</p>
+            <p>GPA: 4.94</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roles & Responsibilities -->
+    <!-- Roles & Achievements (Side-by-Side) -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="split-section-grid">
+          <!-- Left Column: Roles & Responsibilities -->
+          <div class="split-column">
+            <h2 class="section-title">Roles & Responsibilities</h2>
+            <div class="stacked-cards">
+              <div class="card">
+                <span class="timeline-date">2026</span>
+                <h3>Project Lead : Helmet Detection For Motorcycle Riders</h3>
+                <p class="institution">Daffodil International University</p>
+                <ul class="bullet-list">
+                  <li>
+                    Led a 3-member engineering team through requirements
+                    analysis, system modeling, and full-stack delivery of
+                    HelmetGuard.
+                  </li>
+                  <li>
+                    Authored the project proposal, delivered the proposal
+                    presentation, and managed React, FastAPI, and YOLOv8
+                    integration.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card">
+                <span class="timeline-date">2026</span>
+                <h3>Event Coordinator & Visual Designer</h3>
+                <p class="institution">R.S.K.H. SSC 2020 Batch Community</p>
+                <ul class="bullet-list">
+                  <li>
+                    Coordinated batch gatherings and group communications.
+                  </li>
+                  <li>
+                    Designed web, custom cricket jerseys, vector emblems, and
+                    event posters for the "2020 Gladiators" batch team.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Certifications & Achievements -->
+          <div id="certifications" class="split-column">
+            <h2 class="section-title">Certifications & Achievements</h2>
+            <div class="stacked-cards">
+              <div class="card">
+                <h3>Certifications & Seminars</h3>
+                <ul class="bullet-list">
+                  <li>
+                    <strong>Introduction to Discrete Mathematics</strong> —
+                    Wolfram U
+                  </li>
+                  <li>
+                    <strong>Career Planning Roadmap Seminar</strong> — 44th
+                    Batch, Department of Software Engineering, DIU May 2026
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card">
+                <h3>Academic Highlights</h3>
+                <ul class="bullet-list">
+                  <li>
+                    <strong>66 Academic Credits Completed</strong> — B.Sc. in
+                    Software Engineering, DIU.
+                  </li>
+                  <li>
+                    <strong>Software Project Management Case Study</strong> —
+                    Presented risk and security analysis of the 2023 Bangladesh
+                    digital birth & death registration data breach.
+                  </li>
+                  <li>
+                    <strong>OS Memory Management Presentation</strong> —
+                    Delivered a 5-member technical seminar on partitioning,
+                    fragmentation, segmentation, and paging.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="contact-grid">
+          <div class="card">
+            <h3>Contact Information</h3>
+            <p>
+              Open to software engineering internships, collaborative projects,
+              and technical discussions.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <strong>Email:</strong>
+                <a
+                  href="https://mail.google.com/mail/u/0/#inbox?compose=GTvVlcSHwfJhMtWxTjzQvLkpXFVJsXqnTRlXjncPqFMhcRTctmqcmvCPQNPNmsqJWbxSqxkCmrklX"
+                  >abdmualmamun@gmail.com</a
+                >
+              </li>
+              <li>
+                <strong>GitHub:</strong>
+                <a
+                  href="https://github.com/illusioncdx-dot"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/illusioncdx-dot</a
+                >
+              </li>
+              <li>
+                <strong>LinkedIn:</strong>
+                <a
+                  href="https://www.linkedin.com/in/illusion-cdx-636527394/"
+                  target="_blank"
+                  rel="noopener"
+                  >linkedin.com/in/illusion-cdx-636527394/</a
+                >
+              </li>
+              <li>
+                <strong>Location:</strong> 201/1 Madrasah
+                Road,Paikpara,Mirpur-1216,Dhaka Bangladesh
+              </li>
+            </ul>
+          </div>
+
+          <form class="card contact-form" id="contactForm">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your Name" required />
+
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="you@example.com"
+              required
+            />
+
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              rows="4"
+              placeholder="Write your message..."
+              required
+            ></textarea>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Md. Abdullah Al Mamun.</p>
+        <a href="#home" class="back-to-top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
